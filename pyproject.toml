@@ -1,0 +1,19 @@
+[project]
+name = "smart-assistant-homework"
+version = "0.1.0"
+description = "CLI ассистент для ДЗ по LangChain"
+requires-python = ">=3.12"
+dependencies = [
+  "langchain>=1.2.9",
+  "langchain-core>=1.2.9",
+  "langchain-community>=0.4.1",
+  "pydantic>=2.11.0",
+  "langchain_ollama>=1.0.0",
+  "transformers",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=9.0.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
